@@ -1,6 +1,7 @@
+import { LanguageSwitcher } from "./LanguageSwitcher";
+
 import preview from "@/../.storybook/preview";
 
-import { LanguageSwitcher } from "./LanguageSwitcher";
 
 const meta = preview.meta({
     title: 'shared/LanguageSwitcher',

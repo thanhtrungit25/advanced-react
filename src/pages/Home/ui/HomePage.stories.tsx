@@ -1,6 +1,7 @@
+import HomePage from "./HomePage";
+
 import preview from "@/../.storybook/preview";
 
-import HomePage from "./HomePage";
 
 const meta = preview.meta({
     title: 'pages/HomePage',

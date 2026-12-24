@@ -1,6 +1,7 @@
+import { Button } from "./Button";
+
 import preview from "@/../.storybook/preview";
 
-import { Button } from "./Button";
 
 const meta = preview.meta({
     title: "shared/Button",

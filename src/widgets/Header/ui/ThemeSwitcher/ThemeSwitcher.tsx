@@ -1,6 +1,5 @@
 import CircleIcon from "@/shared/assets/icons/Circle.svg?react";
 import { useTheme } from "@/shared/config";
-
 import { AppIcon } from "@/shared/ui/AppIcon";
 import { Button } from "@/shared/ui/Button";
 

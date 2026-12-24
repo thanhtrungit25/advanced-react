@@ -1,9 +1,9 @@
 import { useTranslation } from "react-i18next";
 
-import { Button } from "@/shared/ui/Button";
-import { AppIcon } from "@/shared/ui/AppIcon";
-
 import { languageIconList, type SupportedLngsType } from "@/shared/config";
+import { AppIcon } from "@/shared/ui/AppIcon";
+import { Button } from "@/shared/ui/Button";
+
 
 export const LanguageSwitcher = () => {
     const { i18n } = useTranslation();

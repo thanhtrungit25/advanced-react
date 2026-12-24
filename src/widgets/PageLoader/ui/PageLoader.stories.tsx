@@ -1,6 +1,7 @@
+import { PageLoader } from "./PageLoader";
+
 import preview from "@/../.storybook/preview";
 
-import { PageLoader } from "./PageLoader";
 
 const meta = preview.meta({
     title: 'shared/PageLoader',

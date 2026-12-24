@@ -1,8 +1,10 @@
-import preview from "@/../.storybook/preview";
 import SearchIcon from "@/shared/assets/icons/Search.svg?react";
+
 import { AppIcon } from "../AppIcon";
 
 import { Input } from "./Input";
+
+import preview from "@/../.storybook/preview";
 
 const meta = preview.meta({
     title: "shared/Input",
@@ -20,7 +22,7 @@ export const Default = meta.story({
     },
 });
 
-export const withValue = meta.story({
+export const WithValue = meta.story({
     args: {
         value: "Some value",
     },

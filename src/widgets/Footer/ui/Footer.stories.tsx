@@ -1,6 +1,7 @@
+import { Footer } from "./Footer";
+
 import preview from "@/../.storybook/preview";
 
-import { Footer } from "./Footer";
 
 const meta = preview.meta({
     title: 'shared/Footer',

@@ -1,6 +1,8 @@
-import preview from "@/../.storybook/preview";
 import SearchIcon from "@/shared/assets/icons/Search.svg?react";
+
 import { AppIcon } from "./AppIcon";
+
+import preview from "@/../.storybook/preview";
 
 const meta = preview.meta({
     title: 'shared/AppIcon',

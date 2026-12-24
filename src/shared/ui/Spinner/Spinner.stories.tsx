@@ -1,6 +1,7 @@
+import { Spinner } from "./Spinner";
+
 import preview from "@/../.storybook/preview";
 
-import { Spinner } from "./Spinner";
 
 const meta = preview.meta({
     title: "shared/Spinner",

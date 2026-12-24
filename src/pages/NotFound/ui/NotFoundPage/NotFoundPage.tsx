@@ -1,9 +1,8 @@
 import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router";
+
 import NotFoundIcon from "@/shared/assets/icons/NotFound.svg?react";
-
 import { routePaths } from "@/shared/config";
-
 import { Button } from "@/shared/ui/Button";
 
 import styles from "./NotFoundPage.module.scss";

@@ -1,6 +1,7 @@
 // import { cn } from "@/shared/lib/styling";
-import { Spinner } from "@/shared/ui/Spinner";
 import { useTranslation } from "react-i18next";
+
+import { Spinner } from "@/shared/ui/Spinner";
 
 import styles from "./PageLoader.module.scss";
 

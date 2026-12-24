@@ -1,5 +1,6 @@
+import { type CurrencyType, languageCurrencyList } from "@/shared/config/i18n/LanguageCurrencyList";
+import { type SupportedLngsType, languageIconList } from "@/shared/config/i18n/LanguageIconList";
 import { AppRoutes, routePaths } from "@/shared/config/router/routePaths.ts";
-
 import {
     LOCAL_STORAGE_THEME_KEY,
     Theme,
@@ -13,8 +14,6 @@ export {
     default as i18n,
     supportedLngs,
 } from "./i18n/i18n";
-import { type CurrencyType, languageCurrencyList } from "@/shared/config/i18n/LanguageCurrencyList";
-import { type SupportedLngsType, languageIconList } from "@/shared/config/i18n/LanguageIconList";
 
 export {
     AppRoutes,
