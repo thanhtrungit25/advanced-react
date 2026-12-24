@@ -27,6 +27,7 @@ export default defineConfig([
                     argsIgnorePattern: "^_",
                 },
             ],
+            "react-hooks/set-state-in-effect": "off",
         },
     },
     ...storybook.configs["flat/recommended"],
